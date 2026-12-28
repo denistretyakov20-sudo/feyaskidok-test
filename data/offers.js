@@ -1,0 +1,108 @@
+/* Демонстрационные данные. Заведения и промокоды вымышлены. */
+window.FEYA_DATA = {
+  categories: [
+    { id: "all", label: "Все скидки" },
+    { id: "food", label: "Кафе и еда" },
+    { id: "beauty", label: "Красота" },
+    { id: "shopping", label: "Шопинг" },
+    { id: "gifts", label: "Цветы и подарки" }
+  ],
+  offers: [
+    {
+      id: "coffee",
+      category: "food",
+      shop: "Кофейня «Тёплое зерно»",
+      title: "Кофе и десерт со скидкой",
+      discount: "−15%",
+      code: "МЕЧТА",
+      location: "Кемерово",
+      description: "Скидка 15% на любой кофе и десерт. Небольшой повод сделать приятную паузу.",
+      terms: "Назовите промокод на кассе. Действует на кофе и десерты из меню.",
+      price: "от 210 ₽",
+      oldPrice: "250 ₽",
+      image: "assets/coffee.svg",
+      theme: "pink",
+      url: null
+    },
+    {
+      id: "beauty",
+      category: "beauty",
+      shop: "Студия красоты «Сияй»",
+      title: "Время позаботиться о себе",
+      discount: "−20%",
+      code: "СИЯЙ20",
+      location: "Кемерово",
+      description: "Скидка 20% на маникюр или уходовую процедуру при первом посещении.",
+      terms: "Назовите промокод при записи. Действует только на первое посещение.",
+      price: "1 600 ₽",
+      oldPrice: "2 000 ₽",
+      image: "assets/beauty.svg",
+      theme: "lime",
+      url: null
+    },
+    {
+      id: "fashion",
+      category: "shopping",
+      shop: "Магазин «Новый образ»",
+      title: "Скидка на новую коллекцию",
+      discount: "−1 000 ₽",
+      code: "ОБРАЗ1000",
+      location: "Кемерово",
+      description: "Скидка 1 000 ₽ на одежду и аксессуары из новой коллекции.",
+      terms: "Действует при покупке от 4 000 ₽. Покажите промокод продавцу.",
+      price: "3 000 ₽",
+      oldPrice: "4 000 ₽",
+      image: "assets/fashion.svg",
+      theme: "lilac",
+      url: null
+    },
+    {
+      id: "pizza",
+      category: "food",
+      shop: "Пиццерия «Сырный край»",
+      title: "Вторая пицца в подарок",
+      discount: "1 + 1",
+      code: "ПИЦЦАДВА",
+      location: "Кемерово",
+      description: "Закажите большую пиццу и получите вторую такую же в подарок.",
+      terms: "Действует при самовывозе. Укажите промокод при оформлении заказа.",
+      price: "890 ₽",
+      oldPrice: "1 780 ₽",
+      image: "assets/pizza.svg",
+      theme: "peach",
+      url: null
+    },
+    {
+      id: "flowers",
+      category: "gifts",
+      shop: "Цветочная мастерская «Бутон»",
+      title: "Цветы без особого повода",
+      discount: "−25%",
+      code: "БУКЕТ25",
+      location: "Кемерово",
+      description: "Скидка 25% на готовые букеты и сезонные цветочные композиции.",
+      terms: "Действует на готовые букеты в магазине. Назовите промокод на кассе.",
+      price: "1 875 ₽",
+      oldPrice: "2 500 ₽",
+      image: "assets/flowers.svg",
+      theme: "lime",
+      url: null
+    },
+    {
+      id: "online",
+      category: "shopping",
+      shop: "Онлайн-магазин «Посылка»",
+      title: "Приятные покупки с доставкой",
+      discount: "−15%",
+      code: "ФЕЯ15",
+      location: "Вся Россия",
+      description: "Скидка 15% на первый онлайн-заказ с доставкой в любой город России.",
+      terms: "Введите промокод в корзине. Действует на первый заказ от 2 000 ₽.",
+      price: "1 700 ₽",
+      oldPrice: "2 000 ₽",
+      image: "assets/online.svg",
+      theme: "pink",
+      url: null
+    }
+  ]
+};
